@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+
+# Build artifacts (uncomment if you don't want to commit the bundled file)
+# 汪琪 Gigi Wang · 简历.html
